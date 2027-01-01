@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.89%",
     "time": 134,
-    "timeDay": 83,
-    "timeWeek": 84,
-    "timeMonth": 95,
-    "timeYear": 102,
+    "timeDay": 63,
+    "timeWeek": 86,
+    "timeMonth": 94,
+    "timeYear": 101,
     "dailyMinutesDown": {
       "2026-04-13": 89,
       "2026-05-31": 171,
@@ -29,18 +29,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/hassio.casainfante.qzz.io.ico",
     "slug": "home-assistant",
     "status": "down",
-    "uptime": "42.46%",
+    "uptime": "42.40%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
-    "time": 1368,
-    "timeDay": 39,
-    "timeWeek": 39,
-    "timeMonth": 57,
-    "timeYear": 1175,
+    "time": 1367,
+    "timeDay": 35,
+    "timeWeek": 40,
+    "timeMonth": 56,
+    "timeYear": 1174,
     "dailyMinutesDown": {
-      "2026-12-31": 338,
+      "2027-01-01": 357,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -403,8 +404,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   }
 ]
